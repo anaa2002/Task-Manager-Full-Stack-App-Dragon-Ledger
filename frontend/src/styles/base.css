@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(216, 162, 58, 0.13),
+      transparent 34rem
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(158, 31, 47, 0.14),
+      transparent 30rem
+    ),
+    linear-gradient(135deg, var(--color-bg), #060302);
+}
+
+a {
+  color: var(--color-gold-bright);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-ember);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  letter-spacing: 0.04em;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

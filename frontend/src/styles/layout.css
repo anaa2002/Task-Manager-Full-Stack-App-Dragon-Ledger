@@ -1,0 +1,102 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-main {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+.page-header {
+  margin-bottom: 1.5rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+}
+
+.page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.page-header {
+  padding: 1.25rem 0;
+}
+
+.page-header h1 {
+  margin: 0.25rem 0 0.35rem;
+  color: var(--color-gold-bright);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-shadow: 0 0 26px rgba(243, 196, 91, 0.18);
+}
+
+.page-header p {
+  margin: 0;
+  color: var(--color-muted);
+  max-width: 62ch;
+}
+
+.eyebrow {
+  color: var(--color-ember) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.dashboard-content {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.dashboard-section {
+  display: grid;
+  gap: 1rem;
+}
+
+.scroll-panel {
+  max-height: min(68vh, 720px);
+  overflow-y: auto;
+  padding-right: 0.4rem;
+}
+
+.scroll-panel::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scroll-panel::-webkit-scrollbar-track {
+  background: rgba(16, 7, 6, 0.55);
+  border-radius: 999px;
+}
+
+.scroll-panel::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--color-gold), var(--color-ember));
+  border-radius: 999px;
+}
+
+.scroll-panel {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-gold) rgba(16, 7, 6, 0.55);
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.sticky-panel {
+  position: sticky;
+  top: 6rem;
+}

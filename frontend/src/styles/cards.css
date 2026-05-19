@@ -1,0 +1,76 @@
+.card {
+  border: 1px solid rgba(214, 162, 58, 0.22);
+  border-radius: var(--radius-lg);
+  padding: 1.2rem;
+  background:
+    linear-gradient(145deg, rgba(48, 26, 16, 0.94), rgba(24, 11, 8, 0.94)),
+    radial-gradient(
+      circle at top right,
+      rgba(214, 162, 58, 0.12),
+      transparent 16rem
+    );
+  box-shadow: var(--shadow-card);
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+  color: var(--color-gold-bright);
+}
+
+.card p {
+  color: var(--color-text);
+}
+
+.card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0.8rem 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(214, 162, 58, 0.28);
+  border-radius: 999px;
+  padding: 0.28rem 0.6rem;
+  color: var(--color-parchment);
+  background: rgba(214, 162, 58, 0.08);
+  font-size: 0.8rem;
+}
+
+.badge--danger {
+  border-color: rgba(192, 57, 43, 0.45);
+  background: rgba(158, 31, 47, 0.18);
+}
+
+.card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.card__title {
+  margin: 0 0 0.5rem;
+  color: var(--color-gold-bright);
+}
+
+.card__description {
+  min-height: 2.5rem;
+  color: var(--color-text);
+  opacity: 0.88;
+}
+
+.card__actions a,
+.card__actions button {
+  min-width: fit-content;
+}
+
+.card:hover {
+  border-color: rgba(243, 196, 91, 0.38);
+  box-shadow:
+    var(--shadow-card),
+    0 0 28px rgba(232, 93, 42, 0.13);
+}

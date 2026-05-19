@@ -1,0 +1,13 @@
+.task-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.task-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: linear-gradient(var(--color-gold-bright), var(--color-ember));
+  opacity: 0.85;
+}

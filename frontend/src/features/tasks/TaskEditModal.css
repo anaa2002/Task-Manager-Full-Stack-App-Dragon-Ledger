@@ -1,0 +1,44 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+
+  background: rgba(5, 2, 1, 0.72);
+  backdrop-filter: blur(8px);
+}
+
+.modal {
+  width: min(560px, 100%);
+  border: 1px solid rgba(243, 196, 91, 0.32);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(232, 93, 42, 0.14),
+      transparent 18rem
+    ),
+    var(--color-surface);
+  box-shadow:
+    var(--shadow-card),
+    0 0 42px rgba(232, 93, 42, 0.18);
+}
+
+.modal__header {
+  margin-bottom: 1rem;
+}
+
+.modal__header h2 {
+  margin: 0.2rem 0 0;
+  color: var(--color-gold-bright);
+}
+
+.modal__actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}

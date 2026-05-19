@@ -1,0 +1,29 @@
+:root {
+  --color-bg: #100706;
+  --color-bg-soft: #1a0d09;
+  --color-surface: #24130d;
+  --color-surface-raised: #301a10;
+
+  --color-gold: #d6a23a;
+  --color-gold-bright: #f3c45b;
+  --color-ember: #e85d2a;
+  --color-ruby: #9e1f2f;
+
+  --color-parchment: #ead7a6;
+  --color-text: #f4e6c4;
+  --color-muted: #a98d62;
+
+  --color-border: #5c3a1e;
+  --color-danger: #c0392b;
+  --color-success: #6f8f4e;
+
+  --shadow-card: 0 18px 40px rgba(0, 0, 0, 0.35);
+  --shadow-ember: 0 0 24px rgba(232, 93, 42, 0.22);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+
+  --font-heading: "Cinzel", Georgia, serif;
+  --font-body: Inter, system-ui, sans-serif;
+}

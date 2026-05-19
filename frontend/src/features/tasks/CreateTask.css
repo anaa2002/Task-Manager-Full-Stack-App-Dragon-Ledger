@@ -1,0 +1,8 @@
+.create-task-form {
+  position: sticky;
+  top: 6rem;
+}
+
+.create-task-form h2 {
+  font-size: 1.2rem;
+}
